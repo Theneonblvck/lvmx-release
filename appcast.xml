@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>LVMX</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 15 Jul 2026 20:52:06 -0600</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/Theneonblvck/lvmx-release/main/releases/LVMX-1.0.0.zip" length="51142669" type="application/octet-stream" sparkle:edSignature="USQHrWQfACbiV0vFseleaQa3ML6nq2Eqjh+3Bb8CaSCqkOFDL4hEyRW1Sxy54s/eClQzgVbA6LJZ5sZTwGyDAw=="/>
+        </item>
+    </channel>
+</rss>
