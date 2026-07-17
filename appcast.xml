@@ -3,6 +3,17 @@
     <channel>
         <title>LVMX</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Fri, 17 Jul 2026 04:14:17 -0600</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/Theneonblvck/lvmx-release/main/releases/LVMX-1.0.1.zip" length="51275050" type="application/octet-stream" sparkle:edSignature="kO+BAOlvat6bYOwTePPMvYX1bqpKpVp4jn7rbtNZTYW0NQWiGEPdZ7Akz67Z5my/408HeCHBDVUanx7lihMzBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/Theneonblvck/lvmx-release/main/releases/LVMX5-4.delta" sparkle:deltaFrom="4" length="6116582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977616" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cwcl6wvmVDgacqBrIsVZ2OP8BNNe5z0UlWr2cKF1wP0DzoW6lCrHqUOq+5yjwmwyCoFeu9GZM+QrrgicfoM3AQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Wed, 15 Jul 2026 20:52:06 -0600</pubDate>
             <sparkle:version>4</sparkle:version>
