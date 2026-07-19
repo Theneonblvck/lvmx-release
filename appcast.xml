@@ -3,6 +3,18 @@
     <channel>
         <title>LVMX</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sat, 18 Jul 2026 21:44:15 -0600</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/Theneonblvck/lvmx-release/main/releases/LVMX-1.0.2.zip" length="51936705" type="application/octet-stream" sparkle:edSignature="o0Dd5dCdWjK7V+THcllvQkLZ5khk+RSNzwgLTncAxGhkRKuXSLtGdANhbsGv6nKxMuNjoNKvon7sNr/qTBzVBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/Theneonblvck/lvmx-release/main/releases/LVMX6-5.delta" sparkle:deltaFrom="5" length="6834766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977616" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bgV8FhGSO537iD1TT5FmDUfLtprEd2pb3k49jCCRZbkt2h8GnyIJ+314q7J4iQIx7RoeG9x9UtPZ3SwCJF4WBg=="/>
+                <enclosure url="https://raw.githubusercontent.com/Theneonblvck/lvmx-release/main/releases/LVMX6-4.delta" sparkle:deltaFrom="4" length="6577926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977616" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lkk7SjNVHyFgD6QBn/hftKOxVv6yda6ITsW9Px8oZMU0llKAp3Rmzf0YhfDfLTaknsCQ0mM2kTP1Jawcy4iKBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Fri, 17 Jul 2026 04:14:17 -0600</pubDate>
             <sparkle:version>5</sparkle:version>
